@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Idul Adha</title>
+  <link rel="stylesheet" href="stgyle.css" />
+</head>
+<body>
+
+  <div class="stars"></div>
+  <div class="moon"></div>
+
+  <nav class="navbar">
+    <div class="logo">🕌 Idul Adha</div>
+    <ul>
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#sholat">Sholat</a></li>
+      <li><a href="#doa">Doa</a></li>
+      <li><a href="#makna">Makna</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-box">
+      <span class="badge">1447 H</span>
+      <h1>Selamat Hari Raya Idul Adha</h1>
+      <p>Semoga hari yang suci ini membawa keberkahan, keikhlasan, dan kebahagiaan.</p>
+
+      <div class="countdown">
+        <div><span id="days">00</span><small>Hari</small></div>
+        <div><span id="hours">00</span><small>Jam</small></div>
+        <div><span id="minutes">00</span><small>Menit</small></div>
+        <div><span id="seconds">00</span><small>Detik</small></div>
+      </div>
+
+      <button onclick="setAlarm()">🔔 Set Alarm Sholat Idul Adha</button>
+      <button onclick="showGreeting()">✨ Ucapan Idul Adha</button>
+
+      <p id="alarmText"></p>
+      <p id="message"></p>
+    </div>
+  </section>
+
+  <section class="section" id="sholat">
+    <h2>Tata Cara Sholat Idul Adha</h2>
+
+    <div class="grid">
+      <div class="card">1. Niat sholat Idul Adha dua rakaat.</div>
+      <div class="card">2. Takbiratul ihram seperti sholat biasa.</div>
+      <div class="card">3. Rakaat pertama membaca 7 kali takbir.</div>
+      <div class="card">4. Membaca Al-Fatihah dan surat pendek.</div>
+      <div class="card">5. Rukuk, i’tidal, sujud seperti biasa.</div>
+      <div class="card">6. Rakaat kedua membaca 5 kali takbir.</div>
+      <div class="card">7. Lanjutkan hingga salam.</div>
+      <div class="card">8. Dengarkan khutbah Idul Adha.</div>
+    </div>
+  </section>
+
+  <section class="section" id="doa">
+    <h2>Doa Idul Adha</h2>
+
+    <div class="big-card">
+      <p class="arab">تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ</p>
+      <p>“Taqabbalallahu minna wa minkum.”</p>
+      <p>Semoga Allah menerima amal ibadah kami dan kalian.</p>
+    </div>
+  </section>
+
+  <section class="section" id="makna">
+    <h2>Makna Idul Adha</h2>
+
+    <div class="big-card">
+      <p>
+        Idul Adha mengajarkan kita tentang keikhlasan, pengorbanan,
+        rasa syukur, dan kepedulian kepada sesama. Hari raya ini menjadi
+        pengingat agar kita selalu berbagi dan mendekatkan diri kepada Allah SWT.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <h3>✨ Selamat Idul Adha 1447 H ✨</h3>
+    <p>Mohon maaf lahir dan batin.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
